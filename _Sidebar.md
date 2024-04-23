@@ -1,2 +1,2 @@
-- [Home](wiki/Home)
-  - [Page 2](wiki/Page2)
+- [Home](Home)
+  - [Page 2](Page 2)
