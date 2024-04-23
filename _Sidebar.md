@@ -1,2 +1,2 @@
 - [Home](Home)
-  - [Page 2](KPIs)
+  - [Key Performance Indicators](KPIs)
