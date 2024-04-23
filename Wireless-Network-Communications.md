@@ -1,0 +1,1 @@
+Hello Wireless communication details page!
