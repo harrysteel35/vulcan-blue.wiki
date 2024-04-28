@@ -25,7 +25,7 @@ The project team for Vulcan-Blue consists of two team members, our names are Jos
 
 ## Team Photo
 
-Please note: A team photo will be uploaded to this page in the near future, but for now a picture of Spock will have to do. He is from *Vulcan* and he always wears *Blue*...
+Please note: A team photo will be uploaded to this page in the near future, but for now a picture of Spock will have to do as a placeholder. He is a *Vulcan* and he always wears *Blue*...
 
 Hey, it works for now 🤷
 
