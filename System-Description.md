@@ -38,4 +38,6 @@ No sensors are required for Manual Mode. The open/close of the petals, as well a
 
 ### Extended Mode
 
+If both of the Environmental and Manual modes are fully implemented, a third mode will be developed. In this extended mode, the open/close of the flower's petals will vary dependent on the proximity of a person to the flower, as measured by ultrasonic ranging using the HC-SR04 sensor. The colour and brightness of the flower's RGB LEDs will be dependent on the tilt of the Thingy:52 device in the X and Y directions as measured by the onboard accelerometer peripheral (from the LIS2DH12 device)
+
 <img width="554" alt="System Diagram - Extended" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/98306b5a-3abe-48da-a7bc-f935aafa6767">
