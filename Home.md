@@ -6,9 +6,22 @@ The project team for Vulcan-Blue consists of two team members, our names are Jos
 
 ## Roles and Responsibilities
 
-**Josh Koyama**:
+**Josh Koyama**
+
+* PC app and user interface
+* Implementing manual control mode from GUI
+* Ultrasonic ranging using HC-SR04 and M5Core2 devices
+* MQTT communication
+* PWM outputs from Nucleo-L496ZG board
+
 
 **Harry Steel**:
+
+* Building and maintaining project Wiki
+* Configuring ESP32 to work as a peripheral to allow for wireless communication
+* Thingy:52 firmware
+* iBeacon BLE communication
+* Serial communication between nRF52840-DK and PC GUI
 
 ## Team Photo
 
