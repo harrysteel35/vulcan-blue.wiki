@@ -1,8 +1,14 @@
 # System
 
-general description
+The system will have three different modes of operation, Environmental, Manual and Extended. Each of these different modes will use different sensors to control the mechanical flower.
 
 ## Devices in Use
+**nRF52840**
+**Nucleo-L496ZG**
+**M5Core2**
+**Thingy:52**
+**ESP32**
+
 
 ## Peripherals in use
 
