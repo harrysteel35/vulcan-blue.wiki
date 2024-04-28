@@ -1,4 +1,4 @@
-- [Vulcan Blue](Vulcan-Blue-Homepage)
+- [Vulcan Blue](Home)
 
 - [Project Description](Project-Description)
   - [KPIs](Key-Performance-Indicators)
