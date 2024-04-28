@@ -19,6 +19,18 @@ The system will have three different modes of operation, Environmental, Manual a
 
 ## Peripherals in use
 
+**CCS811**: CO2 and TVOC Air Quality Sensor. This will be used to open/close the petals of the mechanical flower when in environmental mode.
+
+**HTS221**: Capacitive digital sensor for relative humidity and temperature. Used to measure the temperature and control the colour of RGB LEDs when the mechanical flower is in environmental mode.
+
+**BH1745NUC**: Colour Sensor. This device can measure the intensity of ambient light and will be used to control the brightness of the RGB LEDs of the mechanical flower when in environmental mode.
+
+**HC-SR04**: Ultrasonic Distance Sensor. This device will be used to open/close the petals of the mechanical flower when it is in extended mode.
+
+**LIS2DH12**: Three-Axis Linear Accelerometer. This will be used to change both the colour and brightness of the RGB LEDs on the mechanical flower when in extended mode.
+
+
+
 ## System Diagrams
 
 
