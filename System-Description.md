@@ -21,11 +21,21 @@ The system will have three different modes of operation, Environmental, Manual a
 
 ## System Diagrams
 
+
 ### Environmental Mode
+
+The open/close of the petals will be dependent on readings from the TVOC readings from the CCS811 sensor onboard the Thingy:52. The brightness of the RGB LEDs will be dependent on the intensity of ambient light as measured by the BH1745NUC sensor onboard the Thingy:52, and colour of these RGB LEDs will change depending on the temperature as measured by the HTS221 sensor onboard the Thingy:52.
+
 <img width="553" alt="System Diagram - Environmental" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/aea8552f-df07-41d0-8fd5-fa0f9c29d9ab">
 
+
 ### Manual Mode
+
+No sensors are required for Manual Mode. The open/close of the petals, as well as the brightness and colour of the RGB LEDs will be controlled by the PC GUI.
+
 <img width="419" alt="System Diagram - Manual" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/697f8c19-8504-4441-91ab-1816d78f0c7c">
 
+
 ### Extended Mode
+
 <img width="554" alt="System Diagram - Extended" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/98306b5a-3abe-48da-a7bc-f935aafa6767">
