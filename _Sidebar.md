@@ -9,8 +9,5 @@
   - [MQTT Communication Protocol](MQTT-Communication-Protocol)
 
 - [System](System-Description)
-  - [Sensor Details](Sensor-Details)
-  - [Block Diagram](Block-Diagram)
-  - [System Diagram](System-Diagram)
 
 - [Progress Blog](Progress-Blog)
