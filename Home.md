@@ -1,6 +1,6 @@
-Welcome to the homepage of the vulcan-blue wiki!
+# Vulcan Blue
 
-# Team
+Welcome to the homepage of the vulcan-blue wiki!
 
 The project team for Vulcan-Blue consists of two team members, our names are Josh Koyama and Harry Steel.
 
