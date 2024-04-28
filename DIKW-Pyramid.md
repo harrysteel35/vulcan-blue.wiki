@@ -6,16 +6,16 @@ DIKW stands for Data, Information, Knowledge, Wisdom. A DIKW pyramid can help pr
 
 ## Data
 
-ss
+In our project, the Thingy:52 will be collecting data from a number of different sensors and communicating this raw 16-bit data to the nRF58240-DK.
 
 ## Information
 
-ss
+From the raw data received, and based on how the data is encoded, we can extract the relevant information, such as TVOC and CO2 measurements, or temperature and humidity measurements, etc.
 
 ## Knowledge
 
-ss
+Using the various measurements that we have taken, we can determine the air quality of the surrounding area.
 
 ## Wisdom
 
-ss
+Armed with this knowledge of the air quality of the surrounding area, we can monitor the air quality in various rooms of a house or building. This can be important in hospitals, schools, or even in industrial settings such as in the mines or on work sites. Using the knowledge we gather from projects like Vulcan-Blue, can allow us to make better and safer decisions around health and safety.
