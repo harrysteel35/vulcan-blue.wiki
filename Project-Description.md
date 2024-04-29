@@ -15,3 +15,5 @@ Block diagrams of the various systems in project Vulcan-Blue can be found below:
 
 <img width="195" alt="nrf block diagram" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/ba4dcdba-316f-464d-9ceb-bb20716931f4">
 
+<img width="181" alt="nucleo block diagram" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/6adcb1ef-6c6d-426c-a99b-326d65d1b343">
+
