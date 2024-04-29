@@ -11,4 +11,5 @@ When the system is in *Manual Mode*, the user will be able to manually control t
 Block diagrams of the various systems in project Vulcan-Blue can be found below:
 
 
+![thingy52 block diagram 2](https://github.com/harrysteel35/vulcan-blue/assets/107891717/49bde836-ea9c-4591-be60-34ce1a6a9ee8)
 
