@@ -15,7 +15,7 @@ The project team for Vulcan-Blue consists of two team members, our names are Jos
 * PWM outputs from Nucleo-L496ZG board
 
 
-**Harry Steel**:
+**Harry Steel**
 
 * Building and maintaining project Wiki
 * Configuring ESP32 to work as a peripheral to allow for wireless communication
