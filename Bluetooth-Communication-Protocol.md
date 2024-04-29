@@ -22,6 +22,6 @@ The *Minor* parameter is also 16 bits and will be used to transmit the data itse
 
 ## BLE Message Protocol Diagram
 
-A message protocol diagram can be found in the figure below:
+A message protocol diagram for the BLE communicaiton can be found in the figure below:
 
 
