@@ -2,7 +2,6 @@
 
 This project requires wireless communication with the mechanical flower to change its appearance depending on its surrounding environment. These measurements will be made using the sensors that are onboard the Thingy:52, and will be communicated to a nRF58240-DK through BLE transmission using iBeacon packets.
 
-<img width="356" alt="iBeacon" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/4677bc6a-c540-4b58-a382-1401c7a0065c">
 
 Data can be encoded into the *Major* and *Minor* parameters of an iBeacon broadcast. The Thingy:52 will repeatedly load the data collected from its sensors into these *Major* and *Minor* parameters to be broadcasted using BLE. The nRF58240-DK will receive these packets, extract and interpret the data before transmitting it to the PC GUI using Serial UART communication.
 
