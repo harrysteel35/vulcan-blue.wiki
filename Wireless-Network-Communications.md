@@ -7,4 +7,4 @@ Data can be encoded into the *Major* and *Minor* parameters of an iBeacon broadc
 
 The data received by the GUI will be displayed for a user to see, and will also be published to an MQTT topic. An ESP32 will be set up with an application that is subscribed to that same topic, therefore receiving the sensor data. It will send the raw MQTT transmission via UART to a Nucleo-L496ZG, which will decode the data, and change its PWM outputs as required.
 
-Message protocol diagrams for BLE and MQTT communications can be found on their respective subpages.
+Message protocol diagrams for [BLE](https://github.com/harrysteel35/vulcan-blue/wiki/Bluetooth-Communication-Protocol)and MQTT communications can be found on their respective subpages.
