@@ -25,3 +25,4 @@ The *Minor* parameter is also 16 bits and will be used to transmit the data itse
 A message protocol diagram for the BLE communicaiton can be found in the figure below:
 
 
+<img width="557" alt="BLE Message Protocol Diagram" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/79cc2d2c-eb0f-4b25-a950-dac67df657ab">
