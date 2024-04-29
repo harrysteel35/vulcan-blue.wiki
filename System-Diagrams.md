@@ -1,5 +1,6 @@
 # System Diagrams
 
+The mechanical flower will have 3 modes of operation. Environmental, Manual and Extended.
 
 ## Environmental Mode
 
