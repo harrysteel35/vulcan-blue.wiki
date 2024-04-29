@@ -8,12 +8,15 @@ As briefly explained on the [Wireless Network Communications](https://github.com
 These data transmissions should be encoded using JSON format. For example:
 
 ```
-
 {
   "Red LED": 100
   "Green LED": 100
   "Blue LED": 100
   "Flower open closed": 100
 }
-
 ```
+
+## MQTT Message Protocol Diagram
+
+A message protocol diagram for the MQTT communication can be found in the figure below:
+
