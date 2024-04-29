@@ -12,4 +12,3 @@ Block diagrams of the various systems in project Vulcan-Blue can be found below:
 
 
 
-![thingy52 block diagram](https://github.com/harrysteel35/vulcan-blue/assets/107891717/93ebe957-f18f-4945-b07a-89d91774dd0b)
