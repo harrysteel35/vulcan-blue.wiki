@@ -4,7 +4,7 @@
   - [KPIs](Key-Performance-Indicators)
   - [DIKW Pyramid](DIKW-Pyramid)
 
-- [System](System-Description)
+- [System Requirements](System-Requirements)
 
 - [Wireless Network Communications](Wireless-Network-Communications)
   - [Bluetooth Communication Protocol](Bluetooth-Communication-Protocol)
