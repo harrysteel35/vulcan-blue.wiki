@@ -2,6 +2,9 @@
 
 As mentioned on the [Wireless Network Communications](https://github.com/harrysteel35/vulcan-blue/wiki/Wireless-Network-Communications) page, the data form the Thingy:52 will be encoded into the *Major* and *Minor* parameters of the iBeacon broadcast.
 
+<img width="356" alt="iBeacon" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/4677bc6a-c540-4b58-a382-1401c7a0065c">
+
+
 ## *Major* Parameter
 The *Major* parameter will be used to communicate what type of data is being transmitted. This is 16 bits of data, which is the size of two char variables. As such, the *Major* parameter will be encoded as being two characters correcponding to the measurement that is being transmitted. For example:
 
