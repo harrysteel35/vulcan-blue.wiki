@@ -2,10 +2,9 @@
 
 - [Project Description](Project-Description)
   - [System Diagrams](System-Diagrams)
+  - [System Requirements](System-Requirements)
   - [KPIs](Key-Performance-Indicators)
   - [DIKW Pyramid](DIKW-Pyramid)
-
-- [System Requirements](System-Requirements)
 
 - [Wireless Network Communications](Wireless-Network-Communications)
   - [Bluetooth Communication Protocol](Bluetooth-Communication-Protocol)
