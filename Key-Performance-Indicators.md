@@ -7,7 +7,7 @@ All measurements should be updated at a rate of 1Hz or faster.
 ## 2. Accuracy of Measurements
 
 All sensors must be calibrated to give accurate measurements. For example:
-* Temperature measurement (in degrees Celsius) must be accurate to 1 decimal point
+* Temperature measurement (in degrees Celsius) must be calculated to 1 decimal point
 * Humidity (%) must be calculated to 1 decimal place
 
 ## 3. Response Time of Mechanical Flower
