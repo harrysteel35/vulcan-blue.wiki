@@ -42,12 +42,24 @@ Below is the new design for the GUI
 <img width="303" alt="screenshot_homepage" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/7f00bff3-1254-447d-a96e-89c857346d10">
 Homepage - Showcases all the received data from the thingy52
 
+
+
+
 <img width="301" alt="screenshot_environmental_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/d4171a9d-46f1-496e-bc97-a6a26bfe9a75">
 Environmental Mode - Showcases all the data necessary for the function of the app - Air Quality Monitoring
 
 
+
+
+
+
 <img width="298" alt="screenshot_motion_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/e82feaa8-b233-47d6-9de2-13695ae50b03">
 Motion Mode - Showcases the data related to the motion of the thingy52. i.e. AccelerationX, AccelerationY, AccelerationZ.
+
+
+
+
+
 
 <img width="305" alt="screenshot_distance_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/f7cb234c-644e-47eb-8d29-a5ec9e381662">
 Distance Mode - Used for localisation of the thingy52 in relation to the plant (i.e. centre dot).
