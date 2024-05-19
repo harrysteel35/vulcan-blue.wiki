@@ -33,3 +33,21 @@ Below is a snippet of the main function.
 The figure below is a snipped of the printed outputs from the thingy52
 
 <img width="387" alt="Progress Thingy52 Output" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/691217c5-7f2c-4020-b874-87f2821b3f4e">
+
+## 06/05/2024 - PC GUI Redesign
+
+The figures below show a redesigning of the GUI. This was primarily due to a functioning issue with the previous method being difficult to have labels updating to show each bit of incoming serial data from the thingy52 sensors. Previously intended Manual Mode was scrapped due to the implementation of the Motion Mode. As manual mode was intended to be there for testing and debugging, it was found that the motion mode could do the same which in-turn led to redundancy.
+
+Below is the new design for the GUI
+<img width="303" alt="screenshot_homepage" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/7f00bff3-1254-447d-a96e-89c857346d10">
+Homepage - Showcases all the received data from the thingy52
+
+<img width="301" alt="screenshot_environmental_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/d4171a9d-46f1-496e-bc97-a6a26bfe9a75">
+Environmental Mode - Showcases all the data necessary for the function of the app - Air Quality Monitoring
+
+
+<img width="298" alt="screenshot_motion_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/e82feaa8-b233-47d6-9de2-13695ae50b03">
+Motion Mode - Showcases the data related to the motion of the thingy52. i.e. AccelerationX, AccelerationY, AccelerationZ.
+
+<img width="305" alt="screenshot_distance_mode" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/f7cb234c-644e-47eb-8d29-a5ec9e381662">
+Distance Mode - Used for localisation of the thingy52 in relation to the plant (i.e. centre dot).
