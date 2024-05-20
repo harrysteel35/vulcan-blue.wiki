@@ -8,20 +8,28 @@ The project team for Vulcan-Blue consists of two team members, our names are Jos
 
 **Josh Koyama**
 
-* PC app and user interface
-* Implementing manual control mode from GUI
-* Ultrasonic ranging using HC-SR04 and M5Core2 devices
-* MQTT communication
-* PWM outputs from Nucleo-L496ZG board
+* PC GUI app and user interface
+* Data Fusion Algorithm for controlling flower open/close
+* Converting sensor data to RGB and flower open/close
+* MQTT communication of RGB values and servo duty cycle
+* Progress blog
 
 
 **Harry Steel**
 
-* Building and maintaining project Wiki
-* Configuring ESP32 to work as a peripheral to allow for wireless communication
-* Thingy:52 firmware
-* iBeacon BLE communication
-* Serial communication between nRF52840-DK and PC GUI
+
+
+* Thingy52 firmware
+* nRF52840-DK firmware
+* M5Core2 firmware
+* Circuit Playground Express board firmware
+* Eddystone BLE communication between Thingy52 and nRF52840-DK
+* Serial communication between nRF52840-DK and PC GUI in JSON format
+* MQTT communication between nRF52840-DK and M5Core2 in JSON format
+* Serial communication between M5Core2 and Circuit Playground Express board in JSON format
+* Building and maintaining project wiki
+* Progress blog
+* Team Poster
 
 ## Team Photo
 
