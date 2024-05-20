@@ -73,3 +73,16 @@ Motion Mode - Showcases the data related to the motion of the thingy52. i.e. Acc
 
 
 Distance Mode - Used for localisation of the thingy52 in relation to the plant (i.e. centre dot).
+
+
+
+## 14/05/2024 - Implemented reading data from sensors using the thingy52 and nRF52840.
+
+The data read from the thingy52 was then transmitted via serial connection to the main PC node as shown below.
+
+
+<img width="899" alt="screenshot_serial_data" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/1aa06e00-e27e-49f9-a2d1-bfc2e683c661">
+
+
+
+This was sent in JSON format. Using JSON format allows for easy data extraction using Python's JSON library. The data can then be manipulated to be shown on the PC GUI and eventually transmitted through MQTT (the nominated IOT communication with the flower).
