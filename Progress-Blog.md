@@ -78,7 +78,7 @@ Distance Mode - Used for localisation of the thingy52 in relation to the plant (
 
 ## 14/05/2024 - Implemented reading data from sensors using the thingy52 and nRF52840.
 
-The data read from the thingy52 was then transmitted via serial connection to the main PC node as shown below.
+The data read from the thingy52 was then transmitted via serial connection to the main PC node as shown below. The application would be using the following sensor readings from the thingy52: RSSI, TVOC, CO2, Humidity, Temperature, Accelerometer data (X, Y, Z).
 
 
 <img width="899" alt="screenshot_serial_data" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/1aa06e00-e27e-49f9-a2d1-bfc2e683c661">
@@ -86,3 +86,28 @@ The data read from the thingy52 was then transmitted via serial connection to th
 
 
 This was sent in JSON format. Using JSON format allows for easy data extraction using Python's JSON library. The data can then be manipulated to be shown on the PC GUI and eventually transmitted through MQTT (the nominated IOT communication with the flower).
+
+
+## 15/05/2024 - Implemented serial GUI (dashboard) interface.
+
+The GUI now uses the pySerial library to read the incoming data from nRF52840. This data is decoded and the key data fields are extracted using python's JSON library. From this, we are able to have the GUI showcasing the data as it comes in with a refresh rate of 100ms (10 Hz). This is then allows for further implementation of additional features using this data.
+
+
+
+
+<img width="531" alt="screenshot_pyserial_code" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/3bf1f914-064c-461d-8ea5-dc9856ca9a4f">
+
+
+## 15/05/2024 - Implemented MQTT communication interface.
+
+MQTT was implemented to send the data in JSON format to our MQTT topic (un45235205) at our UQ broker: csse4011-iot.zones.eait.uq.edu.au
+
+
+<img width="717" alt="screenshot_mqtt_send_1" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/0615fd6f-a13f-4b73-902b-8f6d448da0b1">
+
+
+
+<img width="719" alt="screenshot_mqtt_send_2" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/f90bb17a-99e9-4669-a403-038077369d8d">
+
+
+
