@@ -95,6 +95,7 @@ The GUI now uses the pySerial library to read the incoming data from nRF52840. T
 
 
 
+
 <img width="531" alt="screenshot_pyserial_code" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/3bf1f914-064c-461d-8ea5-dc9856ca9a4f">
 
 
@@ -108,6 +109,28 @@ MQTT was implemented to send the data in JSON format to our MQTT topic (un452352
 
 
 <img width="719" alt="screenshot_mqtt_send_2" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/f90bb17a-99e9-4669-a403-038077369d8d">
+
+
+The team implemented the MQTT connecting to the CSSE4011 broker: "csse4011-iot.zones.eait.uq.edu.au". This would be the broker that the plant controller will be connected to.
+
+
+<img width="755" alt="screenshot_mqtt_explorer" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/85eb0c41-8264-43d7-ac87-4eee4ed55db3">
+
+
+## 15/05/2024 - Updated the GUI interface to update the Sensor Distance Mode.
+
+Sensor distance mode collects the RSSI data and then translates this to metres using a particular path loss model.
+
+
+<img width="302" alt="screenshot_distance_mode_2" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/c896d846-ad8c-4d66-a39b-d3ecf5d86992">
+
+Below is the path-loss-model utilised. This still gives fairly inaccurate distance readings and thus a Kalman Filter implementation will be utilised to reduce the inaccuracy which may occur due to noisy measurements.
+
+<img width="265" alt="screenshot_path_loss_model" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/29c703a3-3141-434b-9105-0895aedb4c59">
+
+
+
+
 
 
 
