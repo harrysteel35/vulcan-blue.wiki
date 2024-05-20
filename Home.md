@@ -25,9 +25,8 @@ The project team for Vulcan-Blue consists of two team members, our names are Jos
 
 ## Team Photo
 
-Please note: A team photo will be uploaded to this page in the near future, but for now a picture of Spock will have to do as a placeholder. He is a *Vulcan* and he always wears *Blue*...
 
-Hey, it works for now 🤷
+![442733410_766439638804519_944629141030472923_n](https://github.com/harrysteel35/vulcan-blue/assets/107891717/86140979-7b18-44ab-b184-7e7f5bb609b6)
 
-![spock2](https://github.com/harrysteel35/vulcan-blue/assets/107891717/72a705c8-83cf-434d-b9db-46ab87e32876)
+**Harry Steel (Left) and Josh Koyama (Right)**
 
