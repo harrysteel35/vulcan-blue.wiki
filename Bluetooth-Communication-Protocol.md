@@ -17,5 +17,5 @@ Following these 3 bytes, there are 14 byes of data that are sent. Seven sensor m
 
 A message protocol diagram for the BLE communicaiton can be found in the figure below:
 
+<img width="545" alt="mpd ble" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/daf1cbc3-d4f4-4384-b2d7-e5266f14f823">
 
-<img width="583" alt="BLE Message Protocol Diagram 2" src="https://github.com/harrysteel35/vulcan-blue/assets/107891717/b31e974a-b51b-4bbc-8c53-9919c424c16e">
