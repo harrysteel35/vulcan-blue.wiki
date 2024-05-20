@@ -117,7 +117,7 @@ The team implemented the MQTT connecting to the CSSE4011 broker: "csse4011-iot.z
 <img width="755" alt="screenshot_mqtt_explorer" src="https://github.com/harrysteel35/vulcan-blue/assets/141201393/85eb0c41-8264-43d7-ac87-4eee4ed55db3">
 
 
-## 15/05/2024 - Updated the GUI interface to update the Sensor Distance Mode.
+## 17/05/2024 - Updated the GUI interface to update the Sensor Distance Mode.
 
 Sensor distance mode collects the RSSI data and then translates this to metres using a particular path loss model.
 
